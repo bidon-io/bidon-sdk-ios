@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.0.0.0
+* Updated to BidMachine 4.0.0
+
 ## 3.8.2.0
 * Updated to BidMachine 3.8.2
 

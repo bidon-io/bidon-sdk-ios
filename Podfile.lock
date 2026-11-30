@@ -74,10 +74,10 @@ PODS:
     - AppMetricaLog (= 7.0.0)
   - AppMetricaSynchronization (7.0.0):
     - AppMetricaLogSwift (= 7.0.0)
-  - BidMachine (3.8.2):
-    - BidMachine/Static (= 3.8.2)
-  - BidMachine/Static (3.8.2):
-    - OMSDK_Appodeal/Static (= 1.6.3.1)
+  - BidMachine (4.0.0):
+    - BidMachine/Static (= 4.0.0)
+  - BidMachine/Static (4.0.0):
+    - OMSDK_Bidmachine/Static (= 1.6.11)
   - BigoADS (6.1.0)
   - ChartboostSDK (9.14.2)
   - FBAEMKit (17.1.0):
@@ -140,7 +140,7 @@ PODS:
   - myTargetSDK (5.45.0):
     - myTrackerSDK (~> 3.4.2)
   - myTrackerSDK (3.4.2)
-  - OMSDK_Appodeal/Static (1.6.3.1)
+  - OMSDK_Bidmachine/Static (1.6.11)
   - StartAppSDK (4.15.0)
   - SwiftLint (0.63.3)
   - TaurusxAdsSDK (1.21.1):
@@ -160,7 +160,7 @@ PODS:
 DEPENDENCIES:
   - AmazonPublisherServicesSDK (= 5.6.6)
   - AppLovinSDK (= 13.7.0)
-  - BidMachine (= 3.8.2)
+  - BidMachine (= 4.0.0)
   - BigoADS (= 6.1.0)
   - ChartboostSDK (= 9.14.2)
   - FBAudienceNetwork (= 6.22.1)
@@ -223,7 +223,7 @@ SPEC REPOS:
     - MolocoSDKiOS
     - myTargetSDK
     - myTrackerSDK
-    - OMSDK_Appodeal
+    - OMSDK_Bidmachine
     - StartAppSDK
     - SwiftLint
     - TaurusxAdsSDK
@@ -255,7 +255,7 @@ SPEC CHECKSUMS:
   AppMetricaProtobufUtils: 9d95d81190305b30169fedffbf7de98e2e7fd4d7
   AppMetricaStorageUtils: cf8f48ef61394dddf95e0e2aa72b25bbefae0783
   AppMetricaSynchronization: 7fa87dddca6c0077c32039461b3a9d019cb4fdb6
-  BidMachine: 635d477279887bf672eb4ea10bb9a4fe5bc3039b
+  BidMachine: de24b743d1a1c85f3b2ca064643634b2a07b0c60
   BigoADS: 77e52c0881e33b1edd4893c40c7c0d118f06d88c
   ChartboostSDK: a0a62eeaf756b7315ed53608eb21dcb41c6dcd36
   FBAEMKit: cb719c53575a3be86ea873279f30d6a2c4e15881
@@ -274,7 +274,7 @@ SPEC CHECKSUMS:
   MolocoSDKiOS: 72b7918874a021c9da82cc97bf684d94be880686
   myTargetSDK: 665ee85494cacb7e65a725038ad2e25c78120ffb
   myTrackerSDK: 1067f589db77b5374bf39d1e306667a455fa767e
-  OMSDK_Appodeal: a8140ec3e79872f39a3e52d3f279122fa9dfb245
+  OMSDK_Bidmachine: ac6b17699be2c1889d435ae281f7b05b5f321b4d
   StartAppSDK: 8158d8c2672a22fb48e29f59ad0a612a5abff352
   SwiftLint: 387b65567654da8f832d67fe3c53fd2ff2be8539
   TaurusxAdsSDK: 5280ef02e94dfbf621ee9f3225c5dfb9acf1817f
@@ -284,6 +284,6 @@ SPEC CHECKSUMS:
   YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: 45525248164ed7c5b839b46190d25e2d75a346d5
 
 COCOAPODS: 1.16.2
