@@ -100,40 +100,40 @@ PODS:
     - KSCrash/RecordingCore
   - KSCrash/RecordingCore (2.5.1):
     - KSCrash/Core
-  - MintegralAdSDK (8.1.7):
-    - MintegralAdSDK/BannerAd (= 8.1.7)
-    - MintegralAdSDK/BidBannerAd (= 8.1.7)
-    - MintegralAdSDK/BidInterstitialVideoAd (= 8.1.7)
-    - MintegralAdSDK/BidNativeAd (= 8.1.7)
-    - MintegralAdSDK/BidNewInterstitialAd (= 8.1.7)
-    - MintegralAdSDK/BidRewardVideoAd (= 8.1.7)
-    - MintegralAdSDK/InterstitialVideoAd (= 8.1.7)
-    - MintegralAdSDK/NativeAd (= 8.1.7)
-    - MintegralAdSDK/NewInterstitialAd (= 8.1.7)
-    - MintegralAdSDK/RewardVideoAd (= 8.1.7)
-  - MintegralAdSDK/BannerAd (8.1.7):
+  - MintegralAdSDK (8.1.9):
+    - MintegralAdSDK/BannerAd (= 8.1.9)
+    - MintegralAdSDK/BidBannerAd (= 8.1.9)
+    - MintegralAdSDK/BidInterstitialVideoAd (= 8.1.9)
+    - MintegralAdSDK/BidNativeAd (= 8.1.9)
+    - MintegralAdSDK/BidNewInterstitialAd (= 8.1.9)
+    - MintegralAdSDK/BidRewardVideoAd (= 8.1.9)
+    - MintegralAdSDK/InterstitialVideoAd (= 8.1.9)
+    - MintegralAdSDK/NativeAd (= 8.1.9)
+    - MintegralAdSDK/NewInterstitialAd (= 8.1.9)
+    - MintegralAdSDK/RewardVideoAd (= 8.1.9)
+  - MintegralAdSDK/BannerAd (8.1.9):
     - MintegralAdSDK/NativeAd
-  - MintegralAdSDK/BidBannerAd (8.1.7):
+  - MintegralAdSDK/BidBannerAd (8.1.9):
     - MintegralAdSDK/BannerAd
     - MintegralAdSDK/BidNativeAd
-  - MintegralAdSDK/BidInterstitialVideoAd (8.1.7):
+  - MintegralAdSDK/BidInterstitialVideoAd (8.1.9):
     - MintegralAdSDK/BidNativeAd
     - MintegralAdSDK/InterstitialVideoAd
-  - MintegralAdSDK/BidNativeAd (8.1.7):
+  - MintegralAdSDK/BidNativeAd (8.1.9):
     - MintegralAdSDK/NativeAd
-  - MintegralAdSDK/BidNewInterstitialAd (8.1.7):
+  - MintegralAdSDK/BidNewInterstitialAd (8.1.9):
     - MintegralAdSDK/BidNativeAd
     - MintegralAdSDK/NewInterstitialAd
-  - MintegralAdSDK/BidRewardVideoAd (8.1.7):
+  - MintegralAdSDK/BidRewardVideoAd (8.1.9):
     - MintegralAdSDK/BidNativeAd
     - MintegralAdSDK/RewardVideoAd
-  - MintegralAdSDK/InterstitialVideoAd (8.1.7):
+  - MintegralAdSDK/InterstitialVideoAd (8.1.9):
     - MintegralAdSDK/NativeAd
-  - MintegralAdSDK/NativeAd (8.1.7)
-  - MintegralAdSDK/NewInterstitialAd (8.1.7):
+  - MintegralAdSDK/NativeAd (8.1.9)
+  - MintegralAdSDK/NewInterstitialAd (8.1.9):
     - MintegralAdSDK/InterstitialVideoAd
     - MintegralAdSDK/NativeAd
-  - MintegralAdSDK/RewardVideoAd (8.1.7):
+  - MintegralAdSDK/RewardVideoAd (8.1.9):
     - MintegralAdSDK/NativeAd
   - MobileFuseSDK (1.11.0)
   - MolocoSDKiOS (4.12.0)
@@ -169,7 +169,7 @@ DEPENDENCIES:
   - Google-Mobile-Ads-SDK (= 13.12.0)
   - InMobiSDK (= 11.5.0)
   - IronSourceSDK/Ads (= 9.8.0.0)
-  - MintegralAdSDK (= 8.1.7)
+  - MintegralAdSDK (= 8.1.9)
   - MobileFuseSDK (= 1.11.0)
   - MolocoSDKiOS (= 4.12.0)
   - myTargetSDK (= 5.45.0)
@@ -269,7 +269,7 @@ SPEC CHECKSUMS:
   InMobiSDK: ee7350ea87b96ace338bf4443a0fcb8f9b7b0af3
   IronSourceSDK: da7a40dcfd9e052c8ea2bb8614ed146374f5674d
   KSCrash: 8c4464fd5da7de520f2ce4a00fdf63f169a80f18
-  MintegralAdSDK: 611e5c22c00dcb8305481ea3319e7d42ff3a37b7
+  MintegralAdSDK: 78ae00f514e672ae47a42bd4c40779cc0db1a4f5
   MobileFuseSDK: 08da0fcba90e7c208e2817f6964ff4f15bd6f285
   MolocoSDKiOS: 72b7918874a021c9da82cc97bf684d94be880686
   myTargetSDK: 665ee85494cacb7e65a725038ad2e25c78120ffb
@@ -284,6 +284,6 @@ SPEC CHECKSUMS:
   YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: 5d332df048c95bbe3eefb82dfec4f25c62e93953
 
 COCOAPODS: 1.16.2
