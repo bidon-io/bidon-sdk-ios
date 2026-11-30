@@ -137,7 +137,7 @@ PODS:
     - MintegralAdSDK/NativeAd
   - MobileFuseSDK (1.11.0)
   - MolocoSDKiOS (4.12.0)
-  - myTargetSDK (5.45.0):
+  - myTargetSDK (5.49.0):
     - myTrackerSDK (~> 3.4.2)
   - myTrackerSDK (3.4.2)
   - OMSDK_Appodeal/Static (1.6.3.1)
@@ -172,7 +172,7 @@ DEPENDENCIES:
   - MintegralAdSDK (= 8.1.7)
   - MobileFuseSDK (= 1.11.0)
   - MolocoSDKiOS (= 4.12.0)
-  - myTargetSDK (= 5.45.0)
+  - myTargetSDK (= 5.49.0)
   - StartAppSDK (= 4.15.0)
   - SwiftLint
   - TaurusxAdsSDK (= 1.21.1)
@@ -272,7 +272,7 @@ SPEC CHECKSUMS:
   MintegralAdSDK: 611e5c22c00dcb8305481ea3319e7d42ff3a37b7
   MobileFuseSDK: 08da0fcba90e7c208e2817f6964ff4f15bd6f285
   MolocoSDKiOS: 72b7918874a021c9da82cc97bf684d94be880686
-  myTargetSDK: 665ee85494cacb7e65a725038ad2e25c78120ffb
+  myTargetSDK: c98329be9c1893f3b6eef75a104dfc1c51dfe043
   myTrackerSDK: 1067f589db77b5374bf39d1e306667a455fa767e
   OMSDK_Appodeal: a8140ec3e79872f39a3e52d3f279122fa9dfb245
   StartAppSDK: 8158d8c2672a22fb48e29f59ad0a612a5abff352
@@ -284,6 +284,6 @@ SPEC CHECKSUMS:
   YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: a2128c2e97e6c4350b58aecf6ca8c1d27d0fc9e3
 
 COCOAPODS: 1.16.2
