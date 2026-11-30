@@ -1,5 +1,8 @@
 # Changelog
 
+## 13.7.1.0
+* Updated to AppLovinSDK 13.7.1
+
 ## 13.7.0.0
 * Updated to AppLovinSDK 13.7.0
 
