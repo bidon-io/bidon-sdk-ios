@@ -14,7 +14,7 @@ def amazon
 end
 
 def applovin
-  pod 'AppLovinSDK', '13.7.0'
+  pod 'AppLovinSDK', '13.7.1'
 end
 
 def bidmachine 
