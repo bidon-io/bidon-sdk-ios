@@ -135,7 +135,7 @@ PODS:
     - MintegralAdSDK/NativeAd
   - MintegralAdSDK/RewardVideoAd (8.1.7):
     - MintegralAdSDK/NativeAd
-  - MobileFuseSDK (1.11.0)
+  - MobileFuseSDK (1.13.1)
   - MolocoSDKiOS (4.12.0)
   - myTargetSDK (5.45.0):
     - myTrackerSDK (~> 3.4.2)
@@ -170,7 +170,7 @@ DEPENDENCIES:
   - InMobiSDK (= 11.5.0)
   - IronSourceSDK/Ads (= 9.8.0.0)
   - MintegralAdSDK (= 8.1.7)
-  - MobileFuseSDK (= 1.11.0)
+  - MobileFuseSDK (= 1.13.1)
   - MolocoSDKiOS (= 4.12.0)
   - myTargetSDK (= 5.45.0)
   - StartAppSDK (= 4.15.0)
@@ -270,7 +270,7 @@ SPEC CHECKSUMS:
   IronSourceSDK: da7a40dcfd9e052c8ea2bb8614ed146374f5674d
   KSCrash: 8c4464fd5da7de520f2ce4a00fdf63f169a80f18
   MintegralAdSDK: 611e5c22c00dcb8305481ea3319e7d42ff3a37b7
-  MobileFuseSDK: 08da0fcba90e7c208e2817f6964ff4f15bd6f285
+  MobileFuseSDK: bb7ed5326132c5645122febc660bc45653c3473c
   MolocoSDKiOS: 72b7918874a021c9da82cc97bf684d94be880686
   myTargetSDK: 665ee85494cacb7e65a725038ad2e25c78120ffb
   myTrackerSDK: 1067f589db77b5374bf39d1e306667a455fa767e
@@ -284,6 +284,6 @@ SPEC CHECKSUMS:
   YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: c0123f09fc175a77d9468590aa715dd1050702c0
 
 COCOAPODS: 1.16.2
