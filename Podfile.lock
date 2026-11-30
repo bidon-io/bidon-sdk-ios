@@ -1,5 +1,5 @@
 PODS:
-  - AmazonPublisherServicesSDK (5.6.6)
+  - AmazonPublisherServicesSDK (5.7.0)
   - AppLovinSDK (13.7.0)
   - AppMetricaAdSupport (7.0.0):
     - AppMetricaCore (= 7.0.0)
@@ -158,7 +158,7 @@ PODS:
   - zMaticoo (2.3.3)
 
 DEPENDENCIES:
-  - AmazonPublisherServicesSDK (= 5.6.6)
+  - AmazonPublisherServicesSDK (= 5.7.0)
   - AppLovinSDK (= 13.7.0)
   - BidMachine (= 3.8.2)
   - BigoADS (= 6.1.0)
@@ -234,7 +234,7 @@ SPEC REPOS:
     - zMaticoo
 
 SPEC CHECKSUMS:
-  AmazonPublisherServicesSDK: 3116edcdb6297591dada7d7d2d7f69e770d6702d
+  AmazonPublisherServicesSDK: d2f94306d48b9ffabbb7dd726e58003d29816e0e
   AppLovinSDK: 6013e6a087e21ff44c0894eca29345cfddb8506d
   AppMetricaAdSupport: 6e3b2164c2f1c8a3965bc2c3d2f7f79bf81f175b
   AppMetricaCore: 524d08d9489fc2499787374f6e3ec63e55523d21
@@ -284,6 +284,6 @@ SPEC CHECKSUMS:
   YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: 0aeffac46b7bb17466fe861a632f9db99499c755
 
 COCOAPODS: 1.16.2
