@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.22.0.0
+* Updated to UnityAds 4.22.0
+
 ## 4.21.0.0
 * Updated to UnityAds 4.21.0
 * Improved SDK initialization, ad loading, and bidding token performance
