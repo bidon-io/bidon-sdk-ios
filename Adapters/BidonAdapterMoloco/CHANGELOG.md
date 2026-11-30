@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.13.0.0
+* Updated to MolocoSDKiOS 4.13.0
+
 ## 4.12.0.0
 * Updated to MolocoSDKiOS 4.12.0
 
