@@ -30,7 +30,7 @@ def bigo_ads
 end
 
 def dtexchange
-  pod 'Fyber_Marketplace_SDK', '8.5.2'
+  pod 'Fyber_Marketplace_SDK', '8.5.3'
 end
 
 def meta_ads

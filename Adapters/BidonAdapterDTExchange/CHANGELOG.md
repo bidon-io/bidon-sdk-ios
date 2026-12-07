@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.5.3.0
+* Updated to Fyber_Marketplace_SDK 8.5.3
+
 ## 8.5.2.0
 * Updated to Fyber_Marketplace_SDK 8.5.2
 * Register the impression observer with `addGlobalAdDelegate:` instead of the deprecated `globalAdDelegate`
