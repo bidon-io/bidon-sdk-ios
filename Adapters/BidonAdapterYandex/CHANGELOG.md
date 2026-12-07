@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.8.0.0
+* Updated to YandexMobileAds 8.8.0
+
 ## 8.7.0.0
 * Updated to YandexMobileAds 8.7.0
 
