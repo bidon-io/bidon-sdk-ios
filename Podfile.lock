@@ -150,7 +150,7 @@ PODS:
     - UnityCoherenceLib (~> 0.2.0)
   - UnityCoherenceLib (0.2.0)
   - VungleAds (7.8.0)
-  - YandexMobileAds (8.7.0):
+  - YandexMobileAds (8.8.0):
     - AppMetricaAdSupport (>= 7.0.0, ~> 7.0)
     - AppMetricaCore (>= 7.0.0, ~> 7.0)
     - AppMetricaCrashes (>= 7.0.0, ~> 7.0)
@@ -178,7 +178,7 @@ DEPENDENCIES:
   - TaurusxAdsSDK (= 1.21.1)
   - UnityAds (= 4.21.0)
   - VungleAds (= 7.8.0)
-  - YandexMobileAds (= 8.7.0)
+  - YandexMobileAds (= 8.8.0)
   - zMaticoo (= 2.3.3)
 
 SPEC REPOS:
@@ -281,9 +281,9 @@ SPEC CHECKSUMS:
   UnityAds: caaccd3367f77a9a64b061404c5cc8eb2df20103
   UnityCoherenceLib: 9f7a49d0b53897b6627ad2ecf3b8369d015c66f4
   VungleAds: ae45e67efc4930498b5ce0f6bd635a33fb5ff397
-  YandexMobileAds: 0a9127637ba30609d89a689bfd76ad20ae6bf431
+  YandexMobileAds: d6fd3ef4c85f0d5cba3cc23604a723d7069f28b0
   zMaticoo: d7e9811830a22c217cd7d1c08e2691f67525337c
 
-PODFILE CHECKSUM: 77389db5507cab79c3779a929d5386bc4f5ce74e
+PODFILE CHECKSUM: a3a93167b1c385f3c65a73f2974dba9171d799eb
 
 COCOAPODS: 1.16.2
